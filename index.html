@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Upload Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Upload C# Practical</h1>
+
+<form id="uploadForm">
+  <input type="text" id="indexNo" placeholder="Index Number" required><br><br>
+  <input type="file" id="file" accept=".zip" required><br><br>
+  <button type="submit">Submit</button>
+
+  <br><br>
+
+<div id="progressContainer" style="display:none;">
+  <p>Uploading: <span id="progressText">0%</span></p>
+  <div style="width: 100%; background: #ddd;">
+    <div id="progressBar" style="
+      width: 0%;
+      height: 20px;
+      background: green;
+    "></div>
+  </div>
+</div>
+</form>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
